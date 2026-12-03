@@ -1,7 +1,7 @@
 {
   "meta": {
     "skill": "beezwax-bbox-plugin",
-    "version": "1.2.0",
+    "version": "1.2.1",
     "plugin_name": "bBox FileMaker Plug-in",
     "vendor": "Beezwax Datatools, Inc.",
     "license": "free (closed source)",

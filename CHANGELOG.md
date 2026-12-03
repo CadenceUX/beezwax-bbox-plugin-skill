@@ -1,5 +1,15 @@
 # CHANGELOG — beezwax-bbox-plugin
 
+## [1.2.1] — 2026-12-04
+
+Claris ADK 0.18.0. No catalog change.
+
+### Changed
+
+- Under Claris's ADK 0.18: the `filemaker` engine reads plug-ins only from FileMaker Pro 26's
+  Extensions folders; `filemaker --plugin-status`, `FMADK_PLUGINS_SKIP` for a plug-in that hangs,
+  and `filemaker --harvest-plugins` to check the catalog against the installed version.
+
 ## [1.2.0] — 2026-11-18
 
 Data check against the live wiki, using `cadenceux-skill-creator` 2.4.0. Plug-in still 1.06.
